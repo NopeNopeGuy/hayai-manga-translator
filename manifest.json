@@ -1,11 +1,11 @@
 {
-    "name": "hayai_manga_translator",
-    "short_name": "hayai_manga_translator",
+    "name": "Hayai Manga Translator",
+    "short_name": "Hayai Manga",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#141416",
+    "theme_color": "#229ED9",
+    "description": "Streaming manga translation client with progressive page delivery.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
