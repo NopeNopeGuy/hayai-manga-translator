@@ -21,31 +21,6 @@
   <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.3.0/firebase-app.js">
   <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.3.0/firebase-auth.js">
 
-  <script>
-    (function () {
-      try {
-        var supportsWasm =
-          typeof WebAssembly === "object" &&
-          WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0]));
-        if (!supportsWasm) return;
-        var isGhPages = window.location.hostname === "nopenopeguy.github.io";
-        var base = isGhPages ? "https://hayai-manga.web.app/" : document.baseURI;
-        var mjs = document.createElement("link");
-        mjs.rel = "modulepreload";
-        mjs.href = new URL("main.dart.mjs", base).toString();
-        mjs.crossOrigin = "anonymous";
-        document.head.appendChild(mjs);
-
-        var wasm = document.createElement("link");
-        wasm.rel = "preload";
-        wasm.as = "fetch";
-        wasm.href = new URL("main.dart.wasm", base).toString();
-        wasm.crossOrigin = "anonymous";
-        document.head.appendChild(wasm);
-      } catch (_) {}
-    })();
-  </script>
-
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">

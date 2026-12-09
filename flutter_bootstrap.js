@@ -43,7 +43,7 @@ _flutter.supportsDart2Wasm = (WebAssembly.validate(new Uint8Array([0,97,115,109,
 
 
 (function () {
-  const swVersion = "34500198" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+  const swVersion = "2837735666" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
   const isGitHubPages = window.location.hostname === "nopenopeguy.github.io";
   const cdnBaseUrl = isGitHubPages ? "https://hayai-manga.web.app/" : undefined;
 
@@ -78,11 +78,15 @@ _flutter.supportsDart2Wasm = (WebAssembly.validate(new Uint8Array([0,97,115,109,
     { once: true }
   );
 
+  // Skwasm uses shared Wasm memory (`shared: true`), which Gecko/WebKit reject
+  // when not crossOriginIsolated. Only enable Gecko/WebKit Wasm when isolated;
+  // otherwise they safely fall back to dart2js + CanvasKit.
+  const isIsolated = window.crossOriginIsolated === true;
   const config = {
     wasmAllowList: {
       blink: true,
-      webkit: true,
-      gecko: true,
+      webkit: isIsolated,
+      gecko: isIsolated,
     },
   };
   if (cdnBaseUrl) {
