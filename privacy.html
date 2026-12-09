@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Hayai Manga Translator</title>
+  <meta name="description" content="Privacy Policy and Zero Data Retention (ZDR) data handling practices for Hayai Manga Translator.">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./icons/Icon-192.png">
+  <style>
+    :root {
+      --bg: #f3f4f6;
+      --card: #ffffff;
+      --border: #e5e7eb;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #229ed9;
+      --badge-bg: #e0f2fe;
+      --badge-text: #0369a1;
+      --warn-bg: #fef3c7;
+      --warn-text: #92400e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141416;
+        --card: #1e1e22;
+        --border: #28282c;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #38bdf8;
+        --badge-bg: rgba(34, 158, 217, 0.16);
+        --badge-text: #7dd3fc;
+        --warn-bg: rgba(245, 158, 11, 0.14);
+        --warn-text: #fcd34d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+    }
+    .brand span {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .back-link:hover { opacity: 0.92; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    .updated {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.12rem;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    .pill {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      vertical-align: middle;
+      margin-left: 6px;
+    }
+    .pill-warn {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./">
+        <img src="./favicon.png" alt="Hayai logo">
+        <span>Hayai Manga Translator</span>
+      </a>
+      <a class="back-link" href="./">Back to App</a>
+    </header>
+
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 9, 2026</p>
+
+      <p>
+        Hayai Manga Translator is built to process manga translations with minimal data collection.
+        This policy explains what data is processed, how it flows through translation endpoints, and what is stored locally or in your account.
+      </p>
+
+      <h2>1. Ephemeral Image &amp; Translation Data Flow</h2>
+      <ul>
+        <li>
+          <strong>Images are never stored on our servers:</strong> Manga pages you upload are sent over encrypted TLS/WSS connections, processed ephemerally in memory to return translated pages, and discarded when the translation session ends.
+        </li>
+        <li>
+          <strong>Downstream Translation Endpoints — Zero Data Retention (ZDR):</strong>
+          <ul>
+            <li>
+              <strong>DeepSeek (via Fenrir backend) <span class="pill">ZDR</span>:</strong>
+              Extracted dialogue text and optional user-supplied glossary terms sent to the DeepSeek translation endpoint operate under <strong>Zero Data Retention (ZDR)</strong>—requests and outputs are not stored, logged for retention, or used to train models.
+            </li>
+            <li>
+              <strong>Exceptions — SubQ and Google Gemini <span class="pill pill-warn">Exception</span>:</strong>
+              When <strong>SubQ</strong> or <strong>Google Gemini</strong> endpoints are selected or used, they are exceptions to our ZDR guarantee and are governed by those respective providers' data-handling and retention policies.
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>2. Authentication &amp; Account Records</h2>
+      <ul>
+        <li>
+          <strong>Firebase Authentication:</strong> Signing in via Google, Email/Password, or Anonymous Guest creates a session managed by Firebase Authentication.
+        </li>
+        <li>
+          <strong>Cloud Firestore Account State:</strong> Your account UID, remaining credit balance, and account tier are stored in Cloud Firestore so your credits persist across sessions.
+        </li>
+        <li>
+          <strong>Abuse &amp; Rate-Limiting Protections:</strong> To prevent free-tier abuse and enforce rate limits, anti-abuse records store salted HMAC-SHA256 digests rather than raw IP addresses or raw email addresses as database document keys.
+        </li>
+      </ul>
+
+      <h2>3. Payments</h2>
+      <ul>
+        <li>
+          <strong>Solana Pay (USDC) — No KYC:</strong> Credit top-ups currently use non-custodial Solana Pay USDC transfers. We do not collect KYC identity documents, credit card numbers, or billing addresses. Invoice records store pack metadata, payment reference keys, settlement status, and on-chain transaction signatures.
+        </li>
+        <li>
+          <strong>Potential Future Payment Options:</strong> Depending on user demand, card/Stripe (MDR) payment options may be added in the future. If introduced, payment processing will be handled by the respective processor under its privacy policy, and this policy will be updated beforehand.
+        </li>
+      </ul>
+
+      <h2>4. Local Device Storage</h2>
+      <ul>
+        <li>
+          <strong>Browser / Device Storage:</strong> Language preferences, theme choice, and series glossaries are stored locally on your device (browser <code>localStorage</code> on Web; app documents directory on native platforms).
+        </li>
+        <li>
+          <strong>Translation History:</strong> On native platforms, translated history images are saved locally on your device. On Web, history image payloads are not persisted to <code>localStorage</code>.
+        </li>
+      </ul>
+
+      <h2>5. Native Downloader (Android &amp; Desktop Only)</h2>
+      <p>
+        The manga downloader feature is not available on Web. On native apps, network requests go directly from your device to the third-party source you choose.
+      </p>
+
+      <h2>6. Contact &amp; Deletion Requests</h2>
+      <p>
+        For privacy questions or account deletion requests, please open an issue or security report on our GitHub repository:
+        <a href="https://github.com/NopeNopeGuy/hayai-manga-translator" target="_blank" rel="noopener noreferrer">
+          github.com/NopeNopeGuy/hayai-manga-translator
+        </a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
