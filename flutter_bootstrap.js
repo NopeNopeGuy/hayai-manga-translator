@@ -38,12 +38,14 @@ addEventListener("message", eventListener);
 if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"243fd893673d44defeb76ee3f6d310a5f386b419","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd","main.dart.wasm":"de152e3e100595fd2b0200efd9e4037e103d33202a648d2b41cf3e0371af6898","main.dart_module1.wasm":"c18a76b3dd87541e8de60d29eb01edcd0e7b05234c5b83e7f98d9d96f15e6ecd","main.dart_module2.wasm":"3d5d568a489bab6cfac07fabc19254f445d98d2c17a17e2b09f8bc6a28b3ebf8","main.dart_module3.wasm":"5c1e74883062b7437e26db17329a6d61abc7eb6a7e917af7cc99288b25390ffe","main.dart_module4.wasm":"6c7012a1c6bbc1cfd429df782d6621344377aaa0ffcc3cf27cbc8d4a8219491d","main.dart_module5.wasm":"4e776d4805e09c5e0ea41e439ea5d359905db6ccec74ca000763bc095ed625a3","main.dart_module6.wasm":"86e4f1099243116f6d8c5fb9d2da016f8ee2c8061964aea15f61c57f467a3989","main.dart_module7.wasm":"d5ed36093ea3b1a1fb1c3a8324a739e66bbf0eb128f7a6510a4bed0fe6f43940","main.dart_module8.wasm":"7092bae112aea34bdd9a10e0e9abd12f628efa08f0392765f755cea59acf6ee0","main.dart_module9.wasm":"e59802cd1312a9314c3d2d0b79044ae4c5ad960bd85a07afe12f06a06c313c3b","main.dart_module10.wasm":"592fbb2847c5d9b6738a9a55919301e8cfaec6c032e820c44a98e23377b12b46","main.dart_module11.wasm":"e274fcd86f4bafad74301f1a243a2731e47ac662dc55be3e52447874063396c9"},"builds":[{"compileTarget":"dart2wasm","renderer":"skwasm","mainWasmPath":"main.dart.wasm","jsSupportRuntimePath":"main.dart.mjs"},{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}]};
+_flutter.buildConfig = {"engineRevision":"243fd893673d44defeb76ee3f6d310a5f386b419","wasmHashes":{"canvaskit.wasm":"f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c","chromium/canvaskit.wasm":"e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f","skwasm.wasm":"eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7","skwasm_heavy.wasm":"7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b","webparagraph/canvaskit.wasm":"01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e","wimp.wasm":"01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd","main.dart.wasm":"2e54ad79f4aa24de58db25a2b9218eab3e36bfde0285f22fa25391a920e42f7d","main.dart_module1.wasm":"7d0fb3462792be7225ed782eb9024ef5e5df3aea05df6ef24d9e183308287d9c","main.dart_module2.wasm":"9268b982c3f014c356070bae8eeb3f3fdb6dd27ba702c7a258dadf9d11be8a60","main.dart_module3.wasm":"987a54b722ee7024733f355c8e0ec07a02fa00402ca061913a047445a18ada5f","main.dart_module4.wasm":"84b49cf84efba99424fc7a182d0bddef0ca7c135106db685d3356639200e4986","main.dart_module5.wasm":"95b5609c44fb6857464797cfc8135321281ae7ac979dcce381f5c438b7a93ecd","main.dart_module6.wasm":"cffc7b651dc121165d811bea4772ccb18013836fb7f41ec6628bf93b52ed4f5c","main.dart_module7.wasm":"6f0eeede869a49067d28141cf7ddaa4f04eea20ede3ebb56270c24104a1093d3","main.dart_module8.wasm":"d5b5c7e3e82086b25da71f87bb0a430bcfc5f25179017a7d8a835ee7fe7d605a","main.dart_module9.wasm":"856d0514492a1c671c134ef62c43c113fb30a35edee37e7b86d53f68f428349a","main.dart_module10.wasm":"e9b25c9ba23b5b03590859ba61c6a3a724e8c1fb62a57ff7cf1b8068ce89f359","main.dart_module11.wasm":"a23319ae4a413c4e68adb69ac99a4945fe8b03aa449612c5e7e41a34fe0f2188"},"builds":[{"compileTarget":"dart2wasm","renderer":"skwasm","mainWasmPath":"main.dart.wasm","jsSupportRuntimePath":"main.dart.mjs"},{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}]};
 _flutter.supportsDart2Wasm = (WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,95,1,120,0]))&&WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,123,3,2,1,0,10,10,1,8,0,65,0,253,15,253,98,11]))&&!WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0,1,4,1,96,0,0,2,23,1,14,119,97,115,109,58,106,115,45,115,116,114,105,110,103,4,99,97,115,116,0,0]),{"builtins":["js-string"]})&&WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0,1,4,1,96,0,0,3,2,1,0,10,13,1,11,0,2,64,31,64,1,2,0,11,11,11])));
 
 
 (function () {
-  const swVersion = "733830333" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+  const swVersion = "34500198" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+  const isGitHubPages = window.location.hostname === "nopenopeguy.github.io";
+  const cdnBaseUrl = isGitHubPages ? "https://hayai-manga.web.app/" : undefined;
 
   function dismissSplash() {
     const splash = document.getElementById("loading-splash");
@@ -76,19 +78,24 @@ _flutter.supportsDart2Wasm = (WebAssembly.validate(new Uint8Array([0,97,115,109,
     { once: true }
   );
 
-  // Load main bundle & renderer immediately without blocking on service worker activation.
-  // Enable Wasm on supported Blink, WebKit (Safari 26.2+), and Gecko (Firefox 147+) engines;
-  // unsupported browsers automatically fall back to dart2js + CanvasKit via feature detection.
-  _flutter.loader.load({
-    config: {
-      wasmAllowList: {
-        blink: true,
-        webkit: true,
-        gecko: true,
-      },
+  const config = {
+    wasmAllowList: {
+      blink: true,
+      webkit: true,
+      gecko: true,
     },
+  };
+  if (cdnBaseUrl) {
+    config.entrypointBaseUrl = cdnBaseUrl;
+    config.assetBase = cdnBaseUrl;
+  }
+
+  // Load main bundle & renderer immediately without blocking on service worker activation.
+  // When served from GitHub Pages, heavy Wasm/JS/asset payloads stream from Firebase Hosting CDN.
+  _flutter.loader.load({
+    config: config,
     onEntrypointLoaded: async function (engineInitializer) {
-      const appRunner = await engineInitializer.initializeEngine();
+      const appRunner = await engineInitializer.initializeEngine(config);
       await appRunner.runApp();
     },
   });

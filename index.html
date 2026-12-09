@@ -8,12 +8,43 @@
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Streaming manga translation client with progressive page delivery.">
 
-  <!-- Preconnect to critical runtime origins (CanvasKit/Skwasm, Firebase, fonts, API) -->
+  <!-- Preconnect to critical runtime origins (CDN, CanvasKit/Skwasm, Firebase, fonts, API) -->
+  <link rel="preconnect" href="https://hayai-manga.web.app" crossorigin>
   <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://nopenopeguy--manga-translator-web-server.modal.run" crossorigin>
   <link rel="dns-prefetch" href="https://identitytoolkit.googleapis.com">
   <link rel="dns-prefetch" href="https://apis.google.com">
+
+  <!-- Preload bootstrap and Firebase 13.3.0 ES modules in parallel with page parse -->
+  <link rel="preload" href="flutter_bootstrap.js" as="script">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.3.0/firebase-app.js">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.3.0/firebase-auth.js">
+
+  <script>
+    (function () {
+      try {
+        var supportsWasm =
+          typeof WebAssembly === "object" &&
+          WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0]));
+        if (!supportsWasm) return;
+        var isGhPages = window.location.hostname === "nopenopeguy.github.io";
+        var base = isGhPages ? "https://hayai-manga.web.app/" : document.baseURI;
+        var mjs = document.createElement("link");
+        mjs.rel = "modulepreload";
+        mjs.href = new URL("main.dart.mjs", base).toString();
+        mjs.crossOrigin = "anonymous";
+        document.head.appendChild(mjs);
+
+        var wasm = document.createElement("link");
+        wasm.rel = "preload";
+        wasm.as = "fetch";
+        wasm.href = new URL("main.dart.wasm", base).toString();
+        wasm.crossOrigin = "anonymous";
+        document.head.appendChild(wasm);
+      } catch (_) {}
+    })();
+  </script>
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
